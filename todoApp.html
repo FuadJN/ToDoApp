@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<div class="w-[70vw] bg-blue-500 text-white p-3 rounded-[12px] m-auto text-center my-[10px]">
+    <h2 class="text-center">ToDo List</h2>
+    <input type="text" placeholder="add a todo" class="text-xl text-gray-500 p-2 outline-none w-1/2 bg-[#fff] border border-black-300 focus:border-red-700" id="inputId">
+    <button class="text-[20px] py-[8px] px-[12px] rounded-[8px] bg-[red] transition duration-500 cursor-pointer" id="addBtn">Add</button>
+    <button class="text-[20px] py-2 px-3 rounded-[8px] bg-[red] transition duration-500 cursor-pointer" id="saveBtn" disabled>Save Change</button>
+    <ul id="todosElem" class="list-none p-0 my-6 mx-auto"></ul>
+</div>
+
+    <script src="./todoApp.js"></script>
+</body>
+</html>
